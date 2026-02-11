@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitwall - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1A1024;
+            color: #EDE6F2;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        h1 {
+            color: #FFD54F;
+            font-size: 2rem;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .subtitle {
+            color: #B39DDB;
+            font-size: 0.95rem;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #FFB74D;
+            font-size: 1.25rem;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #3D2A4D;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #D4CAE0;
+        }
+
+        ul {
+            margin: 8px 0 16px 24px;
+            color: #D4CAE0;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        strong {
+            color: #EDE6F2;
+        }
+
+        a {
+            color: #B39DDB;
+            text-decoration: none;
+            border-bottom: 1px solid #4A2D8A;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        a:hover {
+            color: #FFD54F;
+            border-color: #FFD54F;
+        }
+
+        .card {
+            background-color: #261834;
+            border: 1px solid #3D2A4D;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+
+        .highlight {
+            background-color: #2F2040;
+            border-left: 3px solid #6C3FE8;
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+            color: #EDE6F2;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #4A2D8A;
+            color: #B39DDB;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-right: 6px;
+            margin-bottom: 4px;
+        }
+
+        .badge--green {
+            background-color: #1B3D2F;
+            color: #81C784;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 20px;
+        }
+
+        th {
+            text-align: left;
+            color: #FFD54F;
+            padding: 10px 12px;
+            border-bottom: 2px solid #3D2A4D;
+            font-size: 0.9rem;
+        }
+
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #261834;
+            color: #D4CAE0;
+            font-size: 0.9rem;
+        }
+
+        tr:hover td {
+            background-color: #1F132B;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #3D2A4D;
+            text-align: center;
+            color: #5A4870;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 32px 16px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.1rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Pitwall &mdash; Formula 1 Wallpaper App &bull; Effective: February 11, 2026</p>
+
+        <div class="highlight">
+            <p>Pitwall is designed with your privacy in mind. We do <strong>not</strong> collect personal data, do <strong>not</strong> use analytics or tracking services, and do <strong>not</strong> display ads.</p>
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>Pitwall stores a minimal amount of data <strong>locally on your device only</strong>. No data is transmitted to our servers or any third-party analytics service.</p>
+
+        <div class="card">
+            <p><strong>Locally stored data includes:</strong></p>
+            <ul>
+                <li>Theme preference (dark / light mode)</li>
+                <li>Favorite wallpapers selection</li>
+                <li>Subscription status (product ID, activation date, expiry date)</li>
+                <li>Home screen widget configuration and cached standings data</li>
+                <li>Scroll positions and UI state</li>
+            </ul>
+        </div>
+
+        <p>This data is stored using the device's local storage (SharedPreferences) and is <strong>never sent to external servers</strong>.</p>
+
+        <h2>2. Permissions</h2>
+        <p>The app requests the following permissions, each for a specific and legitimate purpose:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Permission</th>
+                    <th>Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Internet</td>
+                    <td>Load wallpapers and F1 standings from external sources</td>
+                </tr>
+                <tr>
+                    <td>Network State</td>
+                    <td>Check connectivity before making network requests</td>
+                </tr>
+                <tr>
+                    <td>Storage (Android 12 and below)</td>
+                    <td>Download and save wallpapers to your device</td>
+                </tr>
+                <tr>
+                    <td>Media Images (Android 13+)</td>
+                    <td>Access downloaded wallpapers from your gallery</td>
+                </tr>
+                <tr>
+                    <td>Set Wallpaper</td>
+                    <td>Apply selected wallpaper to your home/lock screen</td>
+                </tr>
+                <tr>
+                    <td>Billing</td>
+                    <td>Process in-app subscription purchases via Google Play</td>
+                </tr>
+                <tr>
+                    <td>Notifications (Android 13+)</td>
+                    <td>Notify you when new wallpapers are available</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Third-Party Services</h2>
+
+        <h3 style="color: #B39DDB; font-size: 1.05rem; margin-top: 16px;">Google Play Billing</h3>
+        <p>Pitwall offers optional subscriptions (monthly and annual) to unlock widget features. All payment processing is handled entirely by <strong>Google Play</strong>. We do not collect, store, or have access to your payment information (credit card numbers, billing address, etc.). Please refer to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> for details on how Google handles your payment data.</p>
+
+        <h2>4. Data Sharing</h2>
+        <p>We do <strong>not</strong> share, sell, or transfer any of your data to third parties. Since all data is stored locally on your device, we have no access to it.</p>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>All app data is stored on your device. You can delete it at any time by:</p>
+        <ul>
+            <li>Clearing the app's data in your device settings</li>
+            <li>Uninstalling the app</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Pitwall does not knowingly collect any personal information from children under 13. The app does not require account creation or any personal data to function.</p>
+
+        <h2>7. Security</h2>
+        <p>Since we do not collect or transmit personal data, your information remains on your device and is protected by your device's own security measures (lock screen, encryption, etc.).</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We encourage you to review this page periodically.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have any questions or concerns about this Privacy Policy or the Pitwall app, please contact us:</p>
+        <div class="card">
+            <p><strong>Email:</strong> <a href="mailto:makabrra35@gmail.com">makabrra35@gmail.com</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/makabrra/privacy-policy" target="_blank" rel="noopener">github.com/makabrra/privacy-policy</a></p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Pitwall. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
